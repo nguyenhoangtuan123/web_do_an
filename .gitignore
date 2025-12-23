@@ -1,0 +1,27 @@
+# --- FILE HỆ THỐNG (Windows/Mac) ---
+.DS_Store
+Thumbs.db
+
+# --- BACKEND PYTHON (Quan trọng) ---
+# Bỏ qua thư mục môi trường ảo (tên thường là venv hoặc env)
+backend/venv/
+backend/env/
+venv/
+env/
+
+# Bỏ qua các file cache code compiled của Python
+__pycache__/
+*.pyc
+
+# Bỏ qua file biến môi trường (chứa mật khẩu/key bí mật)
+.env
+backend/.env
+
+# --- FILE MODEL AI & DATA ---
+# GitHub chặn file > 100MB. Nếu file .pkl của bạn nặng, hãy bỏ comment dòng dưới
+# *.pkl
+# *.h5
+
+# Các file jupyter notebook checkpoint
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
